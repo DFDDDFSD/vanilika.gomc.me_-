@@ -1,0 +1,18 @@
+name: SettlementPlugin
+version: '${project.version}'
+main: ru.settlement.SettlementPlugin
+api-version: '1.21'
+depend: [Vault]
+softdepend: [Essentials, CMI, EconomyPlus]
+commands:
+  poselenie:
+    description: Управление поселениями
+    usage: /poselenie [create|menu|home|rewards|top|delete|info|list|add|kick|admin]
+    aliases: [pos, selo, settlement]
+permissions:
+  settlement.create:
+    description: Создание поселения
+    default: true
+  settlement.admin:
+    description: Администрирование поселений и заданий
+    default: op
